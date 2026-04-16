@@ -26,7 +26,7 @@ This is a prototype repo, not yet a production contract review system. Several s
 
 - Frontend: React, TypeScript, Vite
 - Backend: FastAPI, Pydantic, Uvicorn
-- Optional model integration: Hugging Face routed chat completions
+- Model integration: Hugging Face routed chat completions (Current code uses QWEN, but can be replaced with any model)
 
 ## Repo structure
 
